@@ -1,6 +1,6 @@
 # Arkan (أركان)
 
-> Arkan (أركان) is a free Arabic prayer-times app for iPhone and Apple Watch, made in Cairo by Mohamed Zakaria El-Zoghbi (ZaPlatform, https://zaplatform.com/). Released on the App Store on 2026-09-27 (version 1.0.0, app id 6813938812, requires iOS 26.1 or later). Egypt first: the Egyptian General Authority of Survey method (Fajr 19.5°, Isha 17.5°) is the default. No ads, no accounts, no tracking across apps; the location never leaves the phone. The app's interface is Arabic only.
+> Arkan (أركان) is a free Arabic prayer-times app for iPhone and Apple Watch, made in Cairo by Mohamed Zakaria El-Zoghbi (ZaPlatform, https://zaplatform.com/). Released on the App Store on 2026-09-27 (version 1.0.0, app id 6813938812, requires iOS 26.1 or later). Egypt first: the Egyptian General Authority of Survey method (Fajr 19.5°, Isha 17.5°) is the default. No ads, no accounts, no tracking across apps; the location never reaches the developer (prayer times are computed on the phone; only the mosques-near-me search sends the area to Apple Maps). The app's interface is Arabic only.
 
 - App Store: https://apps.apple.com/app/id6813938812
 - Website: https://arkan.zaplatform.com/ (Arabic), https://arkan.zaplatform.com/en/ (English)
@@ -9,7 +9,7 @@
 ## Pages
 - [أركان بالعربية](https://arkan.zaplatform.com/): the main page, with every feature, screenshots and the FAQ.
 - [Arkan in English](https://arkan.zaplatform.com/en/): the same facts and FAQ in English.
-- [Privacy policy](https://arkan.zaplatform.com/privacy/) ([English](https://arkan.zaplatform.com/en/privacy/)): no account or ads; anonymous usage and crash data via Google Firebase, switchable off in Settings; location stays on the device.
+- [Privacy policy](https://arkan.zaplatform.com/privacy/) ([English](https://arkan.zaplatform.com/en/privacy/)): no account or ads; anonymous usage and crash data via Google Firebase, switchable off in Settings; location never reaches the developer (the mosques-near-me search goes to Apple Maps).
 - [Terms of use](https://arkan.zaplatform.com/terms/) ([English](https://arkan.zaplatform.com/en/terms/)): including the optional tips and the auto-renewing monthly thank-you subscription.
 
 ## Facts
